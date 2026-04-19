@@ -1,0 +1,13 @@
+# Entornos virtuales
+venv/
+.env
+
+# Archivos de la base de datos vectorial
+chroma_db/
+
+# Cache y archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos de sistema
+.DS_Store
